@@ -1,4 +1,4 @@
-Welcome to the HelloUnicornBag wiki!
+Welcome to the HelloUnicornBag Page.
 
 It is just a simple code for turning on and off LED strip, based on input from Reed switches.
 
